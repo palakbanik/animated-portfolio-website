@@ -3,8 +3,25 @@
 @import "tailwindcss";
 
 @theme {
+    /* fonts */
     --font-poppins: "Poppins", sans-serif;
     --font-roboto: "Roboto", sans-serif;
+
+    /* gradient bg color */
+    --color-custom-gradient-bg-one: #302b63;
+    --color-custom-gradient-bg-two: #00bf8f;
+    --color-custom-gradient-bg-three: #1cd8d2;
+}
+
+@layer utilities {
+    .gradient {
+        background: linear-gradient(
+            -45deg,
+            var(--color-custom-gradient-bg-one),
+            var(--color-custom-gradient-bg-two),
+            var(--color-custom-gradient-bg-two)
+        );
+    }
 }
 
 body {
